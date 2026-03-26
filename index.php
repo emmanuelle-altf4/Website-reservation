@@ -23,7 +23,7 @@ if ($base_path == '/' || $base_path == '\\') {
     </div>
 </section>
 
-<!-- Amenities Section -->
+<!-- Amenities Section -->  
 <section id="amenities" class="amenities">
     <div class="section-header">
         <h2>NULL NO WORDS </h2>
